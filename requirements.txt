@@ -1,4 +1,7 @@
 aisuite
+pydantic
+openai
 python-dotenv
 jupyter
+ollama
 

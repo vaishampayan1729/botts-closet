@@ -4,11 +4,7 @@ dependencies:
   - python=3.12
   - pip
   - pip:
-      - aisuite
-      - pydantic
-      - openai
-      - python-dotenv
-      - jupyter
+      - -r requirements.txt
 
 
 
